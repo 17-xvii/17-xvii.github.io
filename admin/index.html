@@ -6,18 +6,19 @@
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>博客写作后台</title>
-  <link rel="stylesheet" href="/admin/admin.css">
+  <link href="/admin/config.yml?v=20261104-schedule" type="text/yaml" rel="cms-config-url">
+  <link rel="stylesheet" href="/admin/admin.css?v=20261022-profile">
 </head>
 <body>
   <header id="editor-help">
     <a href="/">返回博客</a>
     <span>保存草稿后，点击发布才会上线。</span>
-    <a href="https://github.com/arr1chino/voyanissa-blog/actions" target="_blank" rel="noopener noreferrer">查看发布进度</a>
+    <a href="https://github.com/17-xvii/voyanissa-blog/actions" target="_blank" rel="noopener noreferrer">查看发布进度</a>
     <span id="auth-status" role="status"></span>
   </header>
   <p id="editor-loading" role="status">正在打开写作后台…</p>
   <script>window.CMS_MANUAL_INIT=true;</script>
   <script src="/admin/vendor/decap-cms-3.17.1/decap-cms.js"></script>
-  <script src="/admin/editor.js"></script>
+  <script src="/admin/editor.js?v=20261104-schedule"></script>
 </body>
 </html>
